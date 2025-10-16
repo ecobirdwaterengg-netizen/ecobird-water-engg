@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>EcoBird Water Engg - Free Tutorials</title>
+  <meta name="description" content="EcoBird Water Engg: Free practical tutorials on water & wastewater process design — ETP, piping, pump TDH, material selection and more.">
+  <meta property="og:title" content="EcoBird Water Engg - Free Tutorials">
+  <meta property="og:description" content="Practical walkthroughs and calculation examples for water & wastewater engineering.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/assets/og-image.png">
+  <style>
+    :root{--bg:#f6fbff;--card:#fff;--primary:#0b71c6;--accent:#1aa36c;--muted:#6b7280;--radius:12px;--maxw:1100px;--gap:18px;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0f172a}
+    a{color:inherit}
+    .container{max-width:var(--maxw);margin:28px auto;padding:0 18px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:64px;height:64px;border-radius:14px;background:linear-gradient(135deg,var(--primary),var(--accent));display:flex;align-items:center;justify-content:center;color:white;font-weight:800;font-size:22px}
+    .brand h1{margin:0;font-size:20px}
+    nav ul{list-style:none;margin:0;padding:0;display:flex;gap:14px}
+    nav a{color:var(--primary);text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr;gap:20px;align-items:center;padding:26px;background:linear-gradient(180deg, rgba(11,113,198,0.06), rgba(26,163,108,0.03));border-radius:var(--radius)}
+    .tag{display:inline-block;padding:6px 10px;background:rgba(26,163,108,0.12);color:var(--accent);border-radius:8px;font-weight:600;margin-bottom:6px}
+    .cta{display:inline-block;background:var(--primary);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+    .section{margin-top:22px}
+    .section h3{margin:0 0 12px 0}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:var(--gap)}
+    .card{background:var(--card);padding:14px;border-radius:12px;box-shadow:0 6px 18px rgba(12,17,32,0.06);border:1px solid rgba(11,71,120,0.03)}
+    .card img{width:100%;height:140px;object-fit:cover;border-radius:10px}
+    .card h4{margin:10px 0 6px 0}
+    .meta{font-size:13px;color:var(--muted)}
+    .card a{display:inline-block;margin-top:10px;padding:8px 12px;background:var(--accent);color:white;border-radius:8px;text-decoration:none;font-weight:700}
+    .two-col{display:grid;grid-template-columns:1fr 320px;gap:18px}
+    .resources{background:var(--card);padding:14px;border-radius:12px}
+    footer{margin:28px 0 60px 0;color:var(--muted);font-size:14px}
+    .small{font-size:13px;color:var(--muted)}
+    @media (max-width:860px){.two-col{grid-template-columns:1fr}.logo{width:48px;height:48px}}
+    .modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,0.6)}
+    .modal.open{display:flex}
+    .modal-content{width:90%;max-width:900px;background:white;border-radius:10px;overflow:hidden}
+    .modal-content iframe{width:100%;height:520px;border:0}
+    @media (max-width:600px){.modal-content iframe{height:260px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <!-- SVG logo: simple bird + water drop -->
+          <svg width="56" height="56" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1">
+                <stop offset="0" stop-color="#0b71c6" />
+                <stop offset="1" stop-color="#1aa36c" />
+              </linearGradient>
+            </defs>
+            <rect width="64" height="64" rx="12" fill="url(#g1)" />
+            <path d="M20 36c6-8 16-10 22-6-6 6-4 16-12 18-6 1-10-6-10-12z" fill="white" opacity="0.95"/>
+            <path d="M40 20c2 2 2 6 0 8-2 2-6 2-8 0 2-4 4-6 8-8z" fill="white" opacity="0.95"/>
+          </svg>
+        </div>
+        <div>
+          <h1>EcoBird Water Engg</h1>
+          <div class="small">Simplifying Water & Wastewater Design</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#resources">Resources</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div>
+          <span class="tag">Free Tutorials</span>
+          <h2>Hands-on tutorials for water & wastewater process design</h2>
+          <p class="small">Practical walkthroughs on ETP design, piping calculations, pump TDH, materials and more — tailored for practicing engineers and students.</p>
+          <a class="cta" href="#courses">Start Learning</a>
+        </div>
+      </section>
+
+      <section id="courses" class="section">
+        <h3>Featured Courses</h3>
+        <div class="grid" id="courseGrid">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1508780709619-79562169bc64?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Wastewater Treatment Course">
+            <h4>Wastewater Treatment Course — Basic, Intermediate & Advanced</h4>
+            <div class="meta">Detailed process engineering of industrial wastewater treatment plants (basic → advanced).</div>
+            <p class="small" style="margin-top:8px;color:var(--muted)">YouTube videos & playlist: not yet uploaded. Links will be added when available.</p>
+            <a href="#" class="watch" data-video="https://www.youtube.com/embed?listType=user_uploads&list=AItechtools-e7v">Watch Playlist (placeholder)</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="resources" class="section two-col">
+        <div>
+          <h3>Resources & Downloads</h3>
+          <div class="resources">
+            <p class="small">Coming soon: downloadable design checklists, calculation spreadsheets, and sample certificates. Share your email to get notified.</p>
+            <ul>
+              <li>Design Checklist (PDF) - <em>placeholder</em></li>
+              <li>Piping Calculation Sheet (Excel) - <em>placeholder</em></li>
+              <li>Sample Certificate - <em>placeholder image</em></li>
+            </ul>
+            <p class="small">If you want these files hosted on your site, provide Drive links or I can host placeholders for you.</p>
+          </div>
+        </div>
+        <aside>
+          <div class="resources">
+            <h4>Quick Links</h4>
+            <p class="small">Subscribe to the YouTube channel to get updates when new tutorials are posted.</p>
+            <a class="cta" href="http://www.youtube.com/@AItechtools-e7v" target="_blank" rel="noopener">Visit YouTube Channel</a>
+            <div style="margin-top:14px;font-size:13px;color:var(--muted)"><strong>Contact:</strong><br><a href="mailto:ecobirdwaterengg@gmail.com">ecobirdwaterengg@gmail.com</a></div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="certificate" class="section">
+        <h3>Certificate of Participation (Sample)</h3>
+        <div class="card" style="display:flex;align-items:center;gap:12px">
+          <div style="flex:1">
+            <p class="small">A sample participation certificate will be provided to learners who complete course modules. Below is a sample placeholder. I can generate a printable certificate image once you confirm the text and format.</p>
+          </div>
+          <div style="width:280px;height:180px;background:linear-gradient(135deg,var(--primary),var(--accent));border-radius:10px;display:flex;align-items:center;justify-content:center;color:white;font-weight:700">Sample Cert</div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <h3>About EcoBird Water Engg</h3>
+        <div class="card">
+          <p class="small">EcoBird Water Engg provides free, practical tutorials focused on water and wastewater process design. Tutorials include worked examples, calculation walkthroughs, and real-world engineering tips for practicing engineers and students.</p>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <h3>Contact</h3>
+        <div class="card" style="max-width:720px">
+          <p class="small">Have questions or want to suggest a tutorial topic?<br>Use the email link or the subscriber form below to join the mailing list.</p>
+
+          <p style="margin:8px 0"><a class="cta" href="mailto:ecobirdwaterengg@gmail.com">Email EcoBird</a></p>
+
+          <!-- Contact details -->
+          <div style="margin-top:12px;font-size:14px;color:var(--muted)">
+            <strong>Contact:</strong><br>
+            Vivek<br>
+            ✉️ <a href="mailto:ecobirdwaterengg@gmail.com">ecobirdwaterengg@gmail.com</a><br>
+            📞 +91 8217719297
+          </div>
+
+          <p class="small" style="margin-top:12px">Subscribe to updates (Google Form embed below). If you prefer, I can create the Google Form for you and paste the embed code directly into the site.</p>
+
+          <div id="formPlaceholder" style="margin-top:12px">
+<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSd4VBESw5yMK_4w7cCuKDOrKkl8-e2F3ATLvJMXxWuUp5a9-w/viewform?embedded=true" width="100%" height="800" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+</div>
+
+          <p class="small">To collect subscribers use a Google Form with the fields listed below. I can create it for you if you like; tell me and I will generate the form and paste the iframe here.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center">
+        <div>© <strong>EcoBird Water Engg</strong> — Free tutorials on water & wastewater design.</div>
+        <div style="color:var(--muted);font-size:13px">Made with ♥ for engineers</div>
+      </div>
+      <div style="margin-top:12px;font-size:13px;color:var(--muted)">Sitemap: Home · Courses · Resources · About · Contact</div>
+    </footer>
+  </div>
+
+  <!-- Video modal -->
+  <div id="videoModal" class="modal" onclick="closeModal(event)">
+    <div class="modal-content" role="dialog" aria-modal="true">
+      <iframe id="videoFrame" src="" allowfullscreen allow="autoplay; encrypted-media"></iframe>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('click', function(e){
+      var t = e.target;
+      if(t.classList && t.classList.contains('watch')){
+        e.preventDefault();
+        var src = t.getAttribute('data-video');
+        if(src && src.indexOf('embed')>-1){
+          document.getElementById('videoFrame').src = src + '?rel=0&autoplay=1';
+          document.getElementById('videoModal').classList.add('open');
+        } else {
+          window.open(src, '_blank');
+        }
+      }
+    });
+    function closeModal(e){
+      if(e.target.id === 'videoModal'){
+        document.getElementById('videoFrame').src = '';
+        document.getElementById('videoModal').classList.remove('open');
+      }
+    }
+  </script>
+</body>
+</html>
